@@ -1,7 +1,7 @@
 // Le QG — service worker : appli installable, utilisable sans réseau (Firestore garde ses données de son côté).
 // Réseau d'abord, copie gardée au bout de 3 s ou hors ligne. Ne touche qu'à ses propres caches : d'autres applis partagent ce domaine.
-const CACHE = 'qg-d44c54423f';
-const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'css/style.css?v=d44c54423f', 'icons/icon-192.png', 'fonts/Barlow-Bold.ttf', 'fonts/BarlowCondensed-Bold.ttf', 'fonts/Barlow-Medium.ttf', 'js/base.js?v=d44c54423f', 'js/comptes.js?v=d44c54423f', 'js/scene.js?v=d44c54423f', 'js/repertoire.js?v=d44c54423f', 'js/vie.js?v=d44c54423f', 'js/feuilles.js?v=d44c54423f', 'js/admin.js?v=d44c54423f', 'js/demarrage.js?v=d44c54423f'];
+const CACHE = 'qg-16b2409ccd';
+const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'css/style.css?v=16b2409ccd', 'icons/icon-192.png', 'fonts/Barlow-Bold.ttf', 'fonts/BarlowCondensed-Bold.ttf', 'fonts/Barlow-Medium.ttf', 'js/base.js?v=16b2409ccd', 'js/comptes.js?v=16b2409ccd', 'js/scene.js?v=16b2409ccd', 'js/repertoire.js?v=16b2409ccd', 'js/vie.js?v=16b2409ccd', 'js/feuilles.js?v=16b2409ccd', 'js/admin.js?v=16b2409ccd', 'js/demarrage.js?v=16b2409ccd'];
 const LIBS = ['https://unpkg.com/lucide@1.94.0/dist/umd/lucide.min.js', ...['app', 'auth', 'firestore'].map(x => `https://www.gstatic.com/firebasejs/10.14.1/firebase-${x}-compat.js`)];
 const CDN = ['unpkg.com', 'www.gstatic.com', 'fonts.googleapis.com', 'fonts.gstatic.com'];
 
