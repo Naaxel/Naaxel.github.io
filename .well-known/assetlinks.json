@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "fr.naaxel.leqg",
+      "sha256_cert_fingerprints": ["22:19:A9:82:53:6C:CC:4C:1C:3E:1F:51:99:F5:F1:E2:A4:8B:A0:41:EC:D4:13:1D:99:88:23:71:EB:73:3B:8F"]
+    }
+  }
+]
