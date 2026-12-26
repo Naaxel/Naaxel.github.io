@@ -1,7 +1,7 @@
 // Le QG — service worker : appli installable, utilisable sans réseau (Firestore garde ses données de son côté).
 // Réseau d'abord, copie gardée au bout de 3 s ou hors ligne. Ne touche qu'à ses propres caches : d'autres applis partagent ce domaine.
-const CACHE = 'qg-ef8592a116', ART = 'qg-pochettes'; // les pochettes restent d'une version à l'autre
-const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'css/style.css?v=ef8592a116', 'icons/icon-192.png', 'fonts/Barlow-Bold.ttf', 'fonts/BarlowCondensed-Bold.ttf', 'fonts/Barlow-Medium.ttf', 'js/base.js?v=ef8592a116', 'js/comptes.js?v=ef8592a116', 'js/scene.js?v=ef8592a116', 'js/accordages.js?v=ef8592a116', 'js/repertoire.js?v=ef8592a116', 'js/vie.js?v=ef8592a116', 'js/pistes.js?v=ef8592a116', 'js/feuilles.js?v=ef8592a116', 'js/admin.js?v=ef8592a116', 'js/demarrage.js?v=ef8592a116'];
+const CACHE = 'qg-ca785ee85b', ART = 'qg-pochettes'; // les pochettes restent d'une version à l'autre
+const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'css/style.css?v=ca785ee85b', 'icons/icon-192.png', 'fonts/Barlow-Bold.ttf', 'fonts/BarlowCondensed-Bold.ttf', 'fonts/Barlow-Medium.ttf', 'js/base.js?v=ca785ee85b', 'js/comptes.js?v=ca785ee85b', 'js/scene.js?v=ca785ee85b', 'js/accordages.js?v=ca785ee85b', 'js/repertoire.js?v=ca785ee85b', 'js/vie.js?v=ca785ee85b', 'js/pistes.js?v=ca785ee85b', 'js/feuilles.js?v=ca785ee85b', 'js/admin.js?v=ca785ee85b', 'js/exercices.js?v=ca785ee85b', 'js/eleves.js?v=ca785ee85b', 'js/demarrage.js?v=ca785ee85b'];
 const LIBS = ['https://unpkg.com/lucide@1.94.0/dist/umd/lucide.min.js', ...['app', 'auth', 'firestore'].map(x => `https://www.gstatic.com/firebasejs/10.14.1/firebase-${x}-compat.js`)];
 const CDN = ['unpkg.com', 'www.gstatic.com', 'fonts.googleapis.com', 'fonts.gstatic.com'];
 

@@ -16,18 +16,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=ef8592a116">
+<link rel="stylesheet" href="css/style.css?v=ca785ee85b">
 <script defer src="https://unpkg.com/lucide@1.94.0/dist/umd/lucide.min.js"></script>
-<script defer src="js/base.js?v=ef8592a116"></script>
-<script defer src="js/comptes.js?v=ef8592a116"></script>
-<script defer src="js/scene.js?v=ef8592a116"></script>
-<script defer src="js/accordages.js?v=ef8592a116"></script>
-<script defer src="js/repertoire.js?v=ef8592a116"></script>
-<script defer src="js/vie.js?v=ef8592a116"></script>
-<script defer src="js/pistes.js?v=ef8592a116"></script>
-<script defer src="js/feuilles.js?v=ef8592a116"></script>
-<script defer src="js/admin.js?v=ef8592a116"></script>
-<script defer src="js/demarrage.js?v=ef8592a116"></script>
+<script defer src="js/base.js?v=ca785ee85b"></script>
+<script defer src="js/comptes.js?v=ca785ee85b"></script>
+<script defer src="js/scene.js?v=ca785ee85b"></script>
+<script defer src="js/accordages.js?v=ca785ee85b"></script>
+<script defer src="js/repertoire.js?v=ca785ee85b"></script>
+<script defer src="js/vie.js?v=ca785ee85b"></script>
+<script defer src="js/pistes.js?v=ca785ee85b"></script>
+<script defer src="js/feuilles.js?v=ca785ee85b"></script>
+<script defer src="js/admin.js?v=ca785ee85b"></script>
+<script defer src="js/exercices.js?v=ca785ee85b"></script>
+<script defer src="js/eleves.js?v=ca785ee85b"></script>
+<script defer src="js/demarrage.js?v=ca785ee85b"></script>
 </head>
 <body data-view="attente">
 <header>
@@ -40,7 +42,8 @@
     <a href="#evenements"><i data-lucide="calendar-days" class="v2-i"></i>Agenda</a>
     <a href="#membres"><i data-lucide="users" class="v2-i"></i>Membres</a>
   </nav>
-  <a id="hdrAdmin" href="#admin" hidden><i data-lucide="shield" class="v2-i"></i><span>Admin</span></a>
+  <a id="hdrStu" class="hdr-b" href="#eleves" aria-label="Élèves" hidden><i data-lucide="graduation-cap" class="v2-i"></i><span>Élèves</span></a>
+  <a id="hdrAdmin" class="hdr-b" href="#admin" aria-label="Administration" hidden><i data-lucide="shield" class="v2-i"></i><span>Admin</span></a>
 </header>
 <p id="net" role="status" hidden></p>
 <main>
@@ -49,6 +52,7 @@
   <section id="v-bloque" hidden></section>
   <section id="v-groupes" hidden></section>
   <section id="v-admin" hidden></section>
+  <section id="v-eleves" hidden></section>
   <section id="v-accueil" hidden></section>
   <section id="v-morceaux" hidden></section>
   <section id="v-setlists" hidden></section>
